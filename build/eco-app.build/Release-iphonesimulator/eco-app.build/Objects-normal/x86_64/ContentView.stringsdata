@@ -1,0 +1,224 @@
+{
+  "source": "/Users/benpark/Downloads/eco-app/eco-app/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Species",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 209
+        }
+      },
+      {
+        "comment": "",
+        "key": "Food web",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fun Fact",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "Threat Summary",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 354
+        }
+      },
+      {
+        "comment": "",
+        "key": "Threats",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 392
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading conservation ratings...",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 395
+        }
+      },
+      {
+        "comment": "",
+        "key": "Threats",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 412
+        }
+      },
+      {
+        "comment": "",
+        "key": "No researched conservation rating is available for these species.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 416
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ Threats",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 462
+        }
+      },
+      {
+        "comment": "",
+        "key": "At-Risk Species",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 476
+        }
+      },
+      {
+        "comment": "",
+        "key": "No elevated threats recorded",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 510
+        }
+      },
+      {
+        "comment": "",
+        "key": "The researched status table currently shows no at-risk species in this location.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 513
+        }
+      },
+      {
+        "comment": "",
+        "key": "Park",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 589
+        }
+      },
+      {
+        "comment": "",
+        "key": "Threats",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 592
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 601
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ask AI",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 606
+        }
+      },
+      {
+        "comment": "",
+        "key": "Actions",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 610
+        }
+      },
+      {
+        "comment": "",
+        "key": "Thinking…",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 1120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading food web...",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 1167
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading food web...",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 1187
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%%",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1199
+        }
+      },
+      {
+        "comment": "",
+        "key": "•",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 3064
+        }
+      },
+      {
+        "comment": "",
+        "key": "Conservation Status",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 3169
+        }
+      },
+      {
+        "comment": "",
+        "key": "What It Eats",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 3293
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 3339
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ask AI",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 3344
+        }
+      },
+      {
+        "comment": "",
+        "key": "Actions",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 3348
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,41 @@
+{
+  "" : {
+    "const-values" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary.swiftconstvalues",
+    "dependencies" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary.d",
+    "diagnostics" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary.dia",
+    "emit-module-dependencies" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary-emit-module.dia",
+    "pch" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco-app-primary.swiftdeps"
+  },
+  "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/GeneratedAssetSymbols.o"
+  },
+  "/Users/benpark/Downloads/eco-app/eco-app/ContentView.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/ContentView.o"
+  },
+  "/Users/benpark/Downloads/eco-app/eco-app/IUCNRedListService.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/IUCNRedListService.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/IUCNRedListService.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/IUCNRedListService.o"
+  },
+  "/Users/benpark/Downloads/eco-app/eco-app/WeatherConditionsPill.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherConditionsPill.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherConditionsPill.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherConditionsPill.o"
+  },
+  "/Users/benpark/Downloads/eco-app/eco-app/WeatherService.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherService.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherService.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/WeatherService.o"
+  },
+  "/Users/benpark/Downloads/eco-app/eco-app/eco_appApp.swift" : {
+    "index-unit-output-path" : "/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco_appApp.o",
+    "llvm-bc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco_appApp.bc",
+    "object" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/x86_64/eco_appApp.o"
+  }
+}

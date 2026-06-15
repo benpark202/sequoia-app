@@ -1,0 +1,545 @@
+[
+  {
+    "name": "Yosemite National Park",
+    "latitude": 37.8651,
+    "longitude": -119.5383,
+    "bannerUrl": "https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/aramark-parent/yosemite-national-park/site-images/plan/majestic-waterfall-cascading-down-rugged-cliffs-yosemite-national-park-lodging-and-activities-california-united-states.jpg",
+    "description": "Yosemite is a Sierra Nevada montane and alpine biome known for granite cliffs, giant sequoias, and waterfalls.",
+    "threats": [
+      {
+        "title": "Wildfire & fire suppression legacy",
+        "summary": "A century of fire suppression left heavy fuel loads, making today's fires hotter and more destructive."
+      },
+      {
+        "title": "Climate change & drought",
+        "summary": "Warming is shrinking snowpack and worsening drought, heat, and flood extremes that disrupt water flows."
+      },
+      {
+        "title": "Invasive species",
+        "summary": "Non-native plants spread after disturbance and compete with native species for water and space."
+      },
+      {
+        "title": "Air quality & ozone",
+        "summary": "Pollution drifting in from the Central Valley raises ozone levels that stress trees and reduce visibility."
+      },
+      {
+        "title": "High-elevation forest decline",
+        "summary": "Sugar pines are severely threatened by white pine blister rust and bark beetles, and climate-induced water stress has reduced large-diameter trees. Whitebark pines at higher elevations are federally listed because blister rust and mountain pine beetles are driving rapid decline."
+      }
+    ],
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://unsplash.com/photos/lWZRy9IIF0g/download?force=true"
+      },
+      {
+        "name": "Peregrine Falcon",
+        "imageUrl": "https://unsplash.com/photos/PPKhemuRjRs/download?force=true"
+      },
+      {
+        "name": "Steller's Jay",
+        "imageUrl": "https://unsplash.com/photos/aJOAvnz2UOE/download?force=true"
+      },
+      {
+        "name": "American Pika",
+        "imageUrl": "https://unsplash.com/photos/OZvlifbS6xU/download?force=true"
+      },
+      {
+        "name": "Mountain Lion",
+        "imageUrl": "https://unsplash.com/photos/mLG50quVVtM/download?force=true"
+      }
+    ]
+  },
+  {
+    "name": "Lassen Volcanic National Park",
+    "latitude": 40.4977,
+    "longitude": -121.5044,
+    "bannerUrl": "https://www.worldtribune.org/wp-content/uploads/sites/2/2022/12/Lassen_Volcanic_NP_GettyImages-146920727.jpg",
+    "description": "Lassen Volcanic is a subalpine volcanic biome with steaming hydrothermal features, lava formations, and forests.",
+    "threats": [
+      {
+        "title": "Climate-driven snowpack loss",
+        "summary": "Warming is shrinking winter snowpack and shifting fire, habitat, and species patterns."
+      },
+      {
+        "title": "Atmospheric nitrogen & acid deposition",
+        "summary": "Nitrogen and acid deposition are stressing sensitive ecosystems and favoring weedy grasses."
+      },
+      {
+        "title": "Whitebark pine decline",
+        "summary": "Blister rust, beetles, and warming are shrinking the range of this keystone high-elevation tree."
+      },
+      {
+        "title": "Wildfire",
+        "summary": "Hotter, drier summers are raising fire risk across the park and surrounding forests."
+      }
+    ],
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://unsplash.com/photos/lWZRy9IIF0g/download?force=true"
+      },
+      {
+        "name": "American Pika",
+        "imageUrl": "https://unsplash.com/photos/OZvlifbS6xU/download?force=true"
+      },
+      {
+        "name": "California Spotted Owl",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg/1280px-Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg"
+      },
+      {
+        "name": "Great Gray Owl",
+        "imageUrl": ""
+      },
+      {
+        "name": "Douglas Squirrel",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Death Valley National Park",
+    "latitude": 36.5323,
+    "longitude": -116.9325,
+    "bannerUrl": "https://images.unsplash.com/photo-1558544667-1dfaa749d7f2?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Death Valley National Park is the hottest, driest, and lowest national park in the United States, with summer temperatures regularly exceeding 120 degrees Fahrenheit and annual rainfall averaging less than two inches.",
+    "threats": [
+      {
+        "title": "Extreme heat intensification",
+        "summary": "Rising temperatures are making already severe heat harder for plants and animals to endure."
+      },
+      {
+        "title": "Flash flooding & infrastructure damage",
+        "summary": "More intense storms are causing damaging floods that reshape desert habitats and roads."
+      },
+      {
+        "title": "Invasive species",
+        "summary": "Tamarisk and non-native grasses are spreading into rare springs and seeps."
+      },
+      {
+        "title": "Spring and groundwater loss",
+        "summary": "Regional pumping is lowering water levels that support oases, streams, and endemic species."
+      }
+    ],
+    "species": [
+      {
+        "name": "Desert Tortoise",
+        "imageUrl": "https://unsplash.com/photos/C7FsoS33Tfw/download?force=true"
+      },
+      {
+        "name": "Kit Fox",
+        "imageUrl": "https://unsplash.com/photos/0T4R2aLBrmg/download?force=true"
+      },
+      {
+        "name": "Roadrunner",
+        "imageUrl": "https://unsplash.com/photos/vTes47-9aNE/download?force=true"
+      },
+      {
+        "name": "Bighorn Sheep",
+        "imageUrl": "https://unsplash.com/photos/Akx55fw4W9M/download?force=true"
+      },
+      {
+        "name": "Raven",
+        "imageUrl": "https://unsplash.com/photos/GwL24QTL3MA/download?force=true"
+      },
+      {
+        "name": "Kangaroo Rat",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Pinnacles National Park",
+    "latitude": 36.486,
+    "longitude": -121.1825,
+    "bannerUrl": "https://www.nps.gov/pinn/planyourvisit/images/Lake-Bear-Gulch_Volodymyr_adobe.jpeg",
+    "description": "Pinnacles is a chaparral and grassland biome defined by volcanic spires, talus caves, and condor habitat.",
+    "threats": [
+      {
+        "title": "California condor lead poisoning",
+        "summary": "Lead from ammunition remains the top threat because condors ingest it from carcasses."
+      },
+      {
+        "title": "Feral pigs",
+        "summary": "Pigs damage vegetation, erode slopes, and create openings for invasive plants."
+      },
+      {
+        "title": "Invasive plants & fire regime change",
+        "summary": "Yellow starthistle and other invasives alter fuels and complicate chaparral fire management."
+      },
+      {
+        "title": "Drying climate",
+        "summary": "Hotter, drier conditions and less reliable rain are shrinking habitat for birds and streams."
+      }
+    ],
+    "species": [
+      {
+        "name": "California Condor",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/California_Condor_%2829963861340%29.jpg"
+      },
+      {
+        "name": "Kit Fox",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kit_Fox_%289475867560%29.jpg"
+      },
+      {
+        "name": "Burrowing Owl",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Burrowing_Owl_%2837732043526%29.jpg"
+      },
+      {
+        "name": "Great Horned Owl",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bubo_virginianus_06.jpg/500px-Bubo_virginianus_06.jpg"
+      },
+      {
+        "name": "Golden-mantled Ground Squirrel",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Goldmantelziesel.jpg/500px-Goldmantelziesel.jpg"
+      },
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/01_Schwarzb%C3%A4r.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Redwood National and State Parks",
+    "latitude": 41.2132,
+    "longitude": -124.0046,
+    "bannerUrl": "https://rvshare.com/blog/wp-content/uploads/2022/01/shutterstock_1100584175-768x513.jpg",
+    "description": "Redwood is a temperate coastal rainforest biome with foggy forests, streams, and a rugged Pacific coast.",
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Elk",
+        "imageUrl": "https://unsplash.com/photos/PbCy363Dnt0/download?force=true"
+      },
+      {
+        "name": "Harbor Seal",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Common_seal_%28Phoca_vitulina%29_2.jpg/1280px-Common_seal_%28Phoca_vitulina%29_2.jpg"
+      },
+      {
+        "name": "Bald Eagle",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bald_eagle_%2853545494671%29.jpg"
+      },
+      {
+        "name": "California Spotted Owl",
+        "imageUrl": ""
+      },
+      {
+        "name": "Great Gray Owl",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Joshua Tree National Park",
+    "latitude": 33.8734,
+    "longitude": -115.901,
+    "bannerUrl": "https://i.natgeofe.com/n/dc95a8bf-17c2-4479-a1dd-1d0096f5e903/NationalGeographic_1476937.jpg",
+    "description": "Joshua Tree is a Mojave and Colorado Desert biome blending Joshua trees, granite boulders, and open sky.",
+    "threats": [
+      {
+        "title": "Joshua tree die-off",
+        "summary": "Hotter, drier conditions are slowing regeneration and could erase iconic trees over time."
+      },
+      {
+        "title": "Invasive grass–wildfire cycle",
+        "summary": "Cheatgrass and red brome create continuous fuels that make fire more frequent and severe."
+      },
+      {
+        "title": "Groundwater depletion",
+        "summary": "Falling groundwater threatens desert wildlife, oasis habitats, and palm-lined springs."
+      },
+      {
+        "title": "Disrupted pollination",
+        "summary": "Climate stress may separate Joshua trees from the yucca moths they depend on."
+      }
+    ],
+    "species": [
+      {
+        "name": "Desert Tortoise",
+        "imageUrl": "https://unsplash.com/photos/C7FsoS33Tfw/download?force=true"
+      },
+      {
+        "name": "Coyote",
+        "imageUrl": "https://unsplash.com/photos/MLcoHyh0umI/download?force=true"
+      },
+      {
+        "name": "Roadrunner",
+        "imageUrl": "https://unsplash.com/photos/vTes47-9aNE/download?force=true"
+      },
+      {
+        "name": "Jackrabbit",
+        "imageUrl": "https://unsplash.com/photos/yCSr8PIii7o/download?force=true"
+      },
+      {
+        "name": "Chuckwalla",
+        "imageUrl": "https://unsplash.com/photos/66QiqfBZ4Do/download?force=true"
+      },
+      {
+        "name": "Desert Cottontail",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Sequoia National Park",
+    "latitude": 36.4864,
+    "longitude": -118.5658,
+    "bannerUrl": "https://images.unsplash.com/photo-1690914309551-2607aad4f2c0?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2VxdW9pYSUyMG5hdGlvbmFsJTIwcGFya3xlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Sequoia National Park protects the southern Sierra Nevada's ancient giant sequoia groves, including the General Sherman Tree, the largest living tree on Earth by volume at over 52,000 cubic feet. The park spans from foothill chaparral to alpine peaks above 14,000 feet, supporting one of California's most ecologically layered forest ecosystems.",
+    "threats": [
+      {
+        "title": "Megafires and sequoia mortality",
+        "summary": "High-severity crown fires fueled by climate change and decades of suppression have killed a significant share of giant sequoias."
+      },
+      {
+        "title": "Bark beetle outbreaks",
+        "summary": "Drought-stressed and fire-damaged trees become vulnerable to native bark beetles, which have recently killed standing sequoias."
+      },
+      {
+        "title": "Ozone pollution",
+        "summary": "Smog drifting from the Central Valley weakens trees and makes them less able to survive drought."
+      },
+      {
+        "title": "Drought and snowpack loss",
+        "summary": "Longer droughts and reduced snowpack limit water for shallow sequoia roots and stress meadows and riparian habitats."
+      },
+      {
+        "title": "Whitebark and sugar pine decline",
+        "summary": "Blister rust, mountain pine beetles, and warming temperatures are killing high-elevation five-needled pines."
+      }
+    ],
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/01_Schwarzb%C3%A4r.jpg"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mule_buck_elk_creek_m_myatt_%285489214303%29.jpg/500px-Mule_buck_elk_creek_m_myatt_%285489214303%29.jpg"
+      },
+      {
+        "name": "Mountain Lion",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Mountain_Lion_in_Glacier_National_Park.jpg/500px-Mountain_Lion_in_Glacier_National_Park.jpg"
+      },
+      {
+        "name": "Steller's Jay",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Steller%27s_Jay_flagstaff_arizona.jpg/500px-Steller%27s_Jay_flagstaff_arizona.jpg"
+      },
+      {
+        "name": "Marmot",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg/500px-Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg"
+      },
+      {
+        "name": "Douglas Squirrel",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Douglas_Squirrel_DSC3742vvc.jpg/500px-Douglas_Squirrel_DSC3742vvc.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kings Canyon National Park",
+    "latitude": 36.8879,
+    "longitude": -118.5551,
+    "bannerAssetName": "KingsCanyon",
+    "description": "Kings Canyon National Park encompasses one of the deepest canyons in North America, carved by glaciers and the Kings River over millions of years. The park protects vast wilderness of granite peaks, subalpine meadows, and ancient sequoia groves, with much of its backcountry accessible only on foot.",
+    "threats": [
+      {
+        "title": "Non-native trout and frog collapse",
+        "summary": "Introduced trout have reshaped high-elevation lakes and helped drive mountain yellow-legged frogs from most historic sites."
+      },
+      {
+        "title": "Chytrid fungus",
+        "summary": "The chytrid pathogen continues to crash amphibian populations even where trout removal allows partial recovery."
+      },
+      {
+        "title": "Nitrogen deposition and acidification",
+        "summary": "Reactive nitrogen alters alpine lakes and streams, favors weedy species, and can trigger episodic acidification."
+      },
+      {
+        "title": "American pika habitat loss",
+        "summary": "Warming temperatures and shrinking snowpack are pushing pikas into increasingly narrow climate refuges."
+      },
+      {
+        "title": "Riparian degradation",
+        "summary": "Warmer streams, altered flood timing, and invasive grasses are degrading the canyon's riparian corridors."
+      }
+    ],
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://unsplash.com/photos/lWZRy9IIF0g/download?force=true"
+      },
+      {
+        "name": "Golden Eagle",
+        "imageUrl": "https://unsplash.com/photos/XgPVqlHDpHk/download?force=true"
+      },
+      {
+        "name": "American Pika",
+        "imageUrl": "https://unsplash.com/photos/OZvlifbS6xU/download?force=true"
+      },
+      {
+        "name": "Wolverine",
+        "imageUrl": "https://unsplash.com/photos/uGKdkD5Ji_Q/download?force=true"
+      },
+      {
+        "name": "California Spotted Owl",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Channel Islands National Park",
+    "latitude": 34.0069,
+    "longitude": -119.7785,
+    "bannerUrl": "https://cdn.outsideonline.com/wp-content/uploads/2021/06/17/channel-islands-lead_s.jpg",
+    "description": "Channel Islands National Park protects five remote islands off the Southern California coast, where geographic isolation has produced a remarkable concentration of endemic species found nowhere else on Earth. The park's kelp forests, coastal wetlands, and island shrublands support one of the most ecologically distinct marine and terrestrial ecosystems in North America.",
+    "threats": [
+      {
+        "title": "Sea urchin barrens and kelp loss",
+        "summary": "When kelp predators are missing, urchins can overgraze forests and remove nursery habitat."
+      },
+      {
+        "title": "Marine invasive algae",
+        "summary": "Non-native species such as Sargassum horneri can spread quickly and alter kelp forest structure."
+      },
+      {
+        "title": "Pollution and marine debris",
+        "summary": "Nearby coastal development, shipping, and runoff can degrade water quality and habitats."
+      },
+      {
+        "title": "Non-native plants and feral animals",
+        "summary": "Introduced plants and past grazing animals disturbed soils, accelerated erosion, and outcompeted natives."
+      },
+      {
+        "title": "Warming oceans and climate stress",
+        "summary": "Ocean warming, acidification, and sea-level rise threaten kelp forests, beaches, and coastal species."
+      }
+    ],
+    "species": [
+      {
+        "name": "California Sea Lion",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg/1280px-California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg"
+      },
+      {
+        "name": "Island Fox",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg/1280px-Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg"
+      },
+      {
+        "name": "Harbor Seal",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Common_seal_%28Phoca_vitulina%29_2.jpg/1280px-Common_seal_%28Phoca_vitulina%29_2.jpg"
+      },
+      {
+        "name": "Brown Pelican",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Brown_pelican_in_flight_%28Bodega_Bay%29.jpg/1280px-Brown_pelican_in_flight_%28Bodega_Bay%29.jpg"
+      },
+      {
+        "name": "Blue Whale",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+      },
+      {
+        "name": "Elephant Seal",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg/1280px-Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg"
+      },
+      {
+        "name": "House Finch",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/House_finch_%2833688%292.jpg/500px-House_finch_%2833688%292.jpg"
+      },
+      {
+        "name": "Lesser Goldfinch",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg/500px-Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg"
+      },
+      {
+        "name": "Red Crossbill",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Red_Crossbills_%28Male%29.jpg/500px-Red_Crossbills_%28Male%29.jpg"
+      },
+      {
+        "name": "Pine Siskin",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Carduelis_pinus_CT7.jpg/500px-Carduelis_pinus_CT7.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lake Tahoe",
+    "latitude": 39.0968,
+    "longitude": -120.0333,
+    "bannerUrl": "https://cdn.britannica.com/59/4559-050-0828FDDA/Nevada-edge-Lake-Tahoe-Humboldt-Toiyabe-National-Forest.jpg",
+    "description": "Lake Tahoe sits at 6,225 feet in the Sierra Nevada on the California-Nevada border. Known its striking water clarity and deep cobalt blue color, the lake and its surrounding forest ecosystem support a rich diversity of species across alpine and subalpine habitats on top of heavy snowfall by dramatic seasonal change.",
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Osprey",
+        "imageUrl": "https://unsplash.com/photos/_w1m0AO0LsY/download?force=true"
+      },
+      {
+        "name": "Bald Eagle",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bald_eagle_%2853545494671%29.jpg"
+      },
+      {
+        "name": "Marmot",
+        "imageUrl": "https://unsplash.com/photos/DHQfb7Z9qbE/download?force=true"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://unsplash.com/photos/lWZRy9IIF0g/download?force=true"
+      },
+      {
+        "name": "Golden-mantled Ground Squirrel",
+        "imageUrl": ""
+      },
+      {
+        "name": "Cooper’s Hawk",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "name": "Sierra National Forest",
+    "latitude": 37.2799,
+    "longitude": -119.3139,
+    "bannerAssetName": "Sierra",
+    "description": "Sierra National Forest spans 1.3 million acres of the central Sierra Nevada, encompassing diverse terrain from oak woodland foothills to granite alpine peaks above 13,000 feet. The forest borders three national parks and provides critical watershed for millions of Californians downstream, while supporting a mosaic of coniferous forest ecosystems shaped by elevation, fire, and snowmelt.",
+    "species": [
+      {
+        "name": "Black Bear",
+        "imageUrl": "https://unsplash.com/photos/Q041QL3f0A8/download?force=true"
+      },
+      {
+        "name": "Mule Deer",
+        "imageUrl": "https://unsplash.com/photos/lWZRy9IIF0g/download?force=true"
+      },
+      {
+        "name": "Peregrine Falcon",
+        "imageUrl": "https://unsplash.com/photos/PPKhemuRjRs/download?force=true"
+      },
+      {
+        "name": "Mountain Lion",
+        "imageUrl": "https://unsplash.com/photos/mLG50quVVtM/download?force=true"
+      },
+      {
+        "name": "Pine Marten",
+        "imageUrl": "https://unsplash.com/photos/BwCaz0VgVCE/download?force=true"
+      },
+      {
+        "name": "Douglas Squirrel",
+        "imageUrl": ""
+      }
+    ]
+  }
+]

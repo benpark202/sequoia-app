@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/benpark/Downloads/eco-app/build/Release-iphonesimulator/eco-app.app/eco-app'
+relocations:     []
+...

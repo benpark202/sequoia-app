@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>colors</key>
+	<array/>
+	<key>images</key>
+	<array>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/benpark/Downloads/eco-app/eco-app/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameJoshuaTreeBanner</string>
+			<key>relativePath</key>
+			<string>./JoshuaTreeBanner.imageset</string>
+			<key>swiftSymbol</key>
+			<string>joshuaTreeBanner</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/benpark/Downloads/eco-app/eco-app/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameKingsCanyon</string>
+			<key>relativePath</key>
+			<string>./KingsCanyon.imageset</string>
+			<key>swiftSymbol</key>
+			<string>kingsCanyon</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/benpark/Downloads/eco-app/eco-app/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameLakeTahoe</string>
+			<key>relativePath</key>
+			<string>./LakeTahoe.imageset</string>
+			<key>swiftSymbol</key>
+			<string>lakeTahoe</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/benpark/Downloads/eco-app/eco-app/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameSierra</string>
+			<key>relativePath</key>
+			<string>./Sierra.imageset</string>
+			<key>swiftSymbol</key>
+			<string>sierra</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/benpark/Downloads/eco-app/eco-app/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameYosemite</string>
+			<key>relativePath</key>
+			<string>./Yosemite.imageset</string>
+			<key>swiftSymbol</key>
+			<string>yosemite</string>
+		</dict>
+	</array>
+	<key>symbols</key>
+	<array/>
+</dict>
+</plist>

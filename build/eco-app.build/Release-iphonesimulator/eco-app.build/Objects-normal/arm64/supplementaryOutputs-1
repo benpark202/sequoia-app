@@ -1,0 +1,12 @@
+{
+  "/Users/benpark/Downloads/eco-app/eco-app/ContentView.swift" : {
+    "abi-baseline-json" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco_app.abi.json",
+    "const-values" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco-app-primary.swiftconstvalues",
+    "dependencies" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco-app-primary.d",
+    "diagnostics" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco-app-primary.dia",
+    "objc-header" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco_app-Swift.h",
+    "swiftdoc" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco_app.swiftdoc",
+    "swiftmodule" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco_app.swiftmodule",
+    "swiftsourceinfo" : "/Users/benpark/Downloads/eco-app/build/eco-app.build/Release-iphonesimulator/eco-app.build/Objects-normal/arm64/eco_app.swiftsourceinfo"
+  }
+}

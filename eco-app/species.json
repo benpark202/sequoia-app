@@ -1,0 +1,1133 @@
+{
+  "Grizzly Bear": {
+    "description": "The grizzly bear is a powerful omnivore and apex predator of North American wilderness. Recognized by their distinctive shoulder hump, grizzlies can weigh up to 700 pounds and play a vital ecological role as seed dispersers, soil aerators, and nutrient cyclers dragging salmon from streams fertilizes surrounding forests."
+  },
+  "Gray Wolf": {
+    "description": "Once nearly eradicated from the contiguous United States, the gray wolf has made a remarkable comeback through reintroduction programs. As a keystone predator, wolves regulate prey populations and trigger trophic cascades their presence reshapes entire ecosystems by keeping elk and deer moving, which allows streamside vegetation to recover."
+  },
+  "American Bison": {
+    "description": "American bison are the largest land mammals in North America, with bulls weighing up to 2,000 pounds. Once numbering in the tens of millions, bison were hunted to near extinction in the 19th century with fewer than 1,000 remaining by 1890."
+  },
+  "Elk": {
+    "description": "One of the largest members of the deer family, elk are iconic symbols of the American West. Bulls grow massive antlers spanning five feet, shedding them each spring.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoMWJefIprFVvB6QKl9oaMLlsNZgUSZrxCpA&s"
+  },
+  "Bald Eagle": {
+    "description": "The national symbol of the United States, the bald eagle was brought back from the brink of extinction through the banning of DDT and federal protection. These powerful raptors have a wingspan of up to eight feet and can spot a fish from a mile away.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bald_eagle_%2853545494671%29.jpg"
+  },
+  "River Otter": {
+    "description": "North American river otters are playful, highly intelligent semi aquatic mammals that serve as indicators of watershed health. Their sleek waterproof fur, webbed feet, and powerful tails make them formidable swimmers."
+  },
+  "California Condor": {
+    "description": "The California condor is North America's largest flying land bird, with a wingspan reaching nearly ten feet. In 1987, the last 27 wild condors were captured to prevent extinction, launching an intensive captive breeding program."
+  },
+  "Bighorn Sheep": {
+    "description": "Named for their massive curved horns that can weigh up to 30 pounds, bighorn sheep are superbly adapted to rugged mountain terrain. Specialized hooves with hard outer edges for grip and soft inner pads for traction allow them to navigate near vertical cliffs."
+  },
+  "Mule Deer": {
+    "description": "Mule deer are named for their large, mule like ears that rotate independently to detect predators. One of the West's most abundant large mammals, they undertake some of the longest migrations of any land animal in the lower 48 states some herds travel over 150 miles between summer and winter ranges.",
+    "imageUrl": "https://muledeer.org/wp-content/uploads/MDF_Facts_4.png"
+  },
+  "Mountain Lion": {
+    "description": "The mountain lion holds the record as the widest ranging wild land animal in the Western Hemisphere, found from Canada to Patagonia. Solitary and largely nocturnal, these ambush predators can leap 40 feet horizontally and 15 feet vertically."
+  },
+  "Ringtail Cat": {
+    "description": "Despite its name, the ringtail is not a cat but a member of the raccoon family. These nimble nocturnal hunters inhabit rocky canyon country across the American Southwest, using their long striped tails for balance while scaling sheer cliff faces.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ringtail_cat.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  },
+  "Peregrine Falcon": {
+    "description": "The peregrine falcon is the fastest animal on Earth, reaching speeds over 240 mph in a hunting stoop. Like the bald eagle, peregrines were nearly wiped out by DDT poisoning and were delisted from the Endangered Species Act in 1999 following a remarkable recovery."
+  },
+  "Desert Tortoise": {
+    "description": "The desert tortoise has survived in the Mojave and Sonoran deserts for over 15 million years. They can store a year's worth of water in their bladder and spend up to 95% of their lives underground in self excavated burrows."
+  },
+  "Kit Fox": {
+    "description": "The kit fox is North America's smallest wild canid, weighing just 3 to 6 pounds. Their oversized ears serve dual purposes: detecting prey underground and dissipating heat in their desert environment."
+  },
+  "Roadrunner": {
+    "description": "The greater roadrunner is a ground dwelling cuckoo that can sprint up to 26 mph to chase down prey including rattlesnakes, lizards, and scorpions. They are year round residents of the Chihuahuan, Sonoran, and Mojave deserts, using a unique strategy to cope with cold nights: exposing dark pigmented back skin to morning sunlight to warm up.",
+    "imageUrl": "https://i0.wp.com/littlewildstreak.com/wp-content/uploads/2023/07/roadrunner-2014-b.jpg?fit=1200%2C1055&ssl=1"
+  },
+  "Raven": {
+    "description": "The common raven is one of the most intelligent animals on Earth, with cognitive abilities rivaling those of great apes. Ravens solve multi step puzzles, use tools, plan for the future, and demonstrate empathy."
+  },
+  "Coyote": {
+    "description": "The coyote is one of North America's most successful predators, expanding its range dramatically over the past century as wolves were extirpated. Originally inhabiting open prairies, coyotes now thrive in every habitat on the continent including major cities.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/2009-Coyote-Yosemite.jpg/500px-2009-Coyote-Yosemite.jpg"
+  },
+  "Jackrabbit": {
+    "description": "Black tailed jackrabbits are hares born fully furred with eyes open, capable of running within hours of birth. Their enormous ears radiate heat, acting as built in air conditioning in the desert."
+  },
+  "Chuckwalla": {
+    "description": "The chuckwalla is the second largest lizard native to the United States, reaching over 16 inches in length. A strict herbivore, it feeds on desert flowers, leaves, and fruit."
+  },
+  "Black Bear": {
+    "description": "North America's most widely distributed bear, the black bear is found in 41 U. S.",
+    "imageUrl": "https://www.greatswamp.org/wp-content/uploads/2022/07/black-bear.jpg"
+  },
+  "Black bear": {
+    "imageUrl": "https://www.greatswamp.org/wp-content/uploads/2022/07/black-bear.jpg"
+  },
+  "Steller's Jay": {
+    "description": "The Steller's jay is the only crested jay in the western United States and the provincial bird of British Columbia. These bold, intelligent corvids are known for raiding campsites and imitating hawk calls to frighten other birds from food."
+  },
+  "Marmot": {
+    "description": "Yellow bellied marmots inhabit rocky alpine and subalpine zones in the Sierra Nevada and Rocky Mountains. True hibernators, they spend up to eight months per year in torpor, surviving entirely on fat reserves.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg/500px-Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg"
+  },
+  "Golden Eagle": {
+    "description": "The golden eagle is the most powerful raptor in North America, with a wingspan reaching 7. 5 feet.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/500px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg"
+  },
+  "American Pika": {
+    "description": "The American pika is a small, rounded relative of rabbits living in talus fields at high elevations in the Sierra Nevada and Rocky Mountains. Unlike most cold adapted mammals, pikas do not hibernate instead they frantically collect and cure vegetation into haypiles that sustain them through winter.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Pika_Feeding_Yellowstone.jpg/500px-Pika_Feeding_Yellowstone.jpg"
+  },
+  "Wolverine": {
+    "description": "The wolverine is the largest land dwelling member of the weasel family and one of the most ferocious predators relative to its size capable of driving grizzly bears from carcasses. Found in remote subalpine regions, males may range over 500 square miles."
+  },
+  "California Sea Lion": {
+    "description": "California sea lions are highly intelligent, social pinnipeds found along the Pacific coast from British Columbia to Mexico. Males can weigh up to 850 pounds.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg/1280px-California_Sea_Lion%2C_Monterey%2C_California%2C_United_States_imported_from_iNaturalist_photo_203598492.jpg"
+  },
+  "Island Fox": {
+    "description": "The island fox is found only on six of the eight California Channel Islands, with each island harboring a distinct subspecies that evolved in isolation. At just 4 to 5 pounds, they are the smallest fox in the United States.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg/1280px-Urocyon_littoralis_%28Island_fox%29_FWS_001.jpg"
+  },
+  "Harbor Seal": {
+    "description": "Harbor seals are the most widely distributed pinnipeds in the Northern Hemisphere. Unlike sea lions, they cannot rotate their hind flippers forward, making them awkward on land but exceptionally agile in water.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Common_seal_%28Phoca_vitulina%29_2.jpg/1280px-Common_seal_%28Phoca_vitulina%29_2.jpg"
+  },
+  "Brown Pelican": {
+    "description": "The brown pelican is the only dark plumaged pelican in North America and the smallest of the world's eight pelican species. Like the bald eagle, brown pelicans were nearly wiped out by DDT and were delisted from the Endangered Species Act in 2009 after a remarkable recovery.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Brown_pelican_in_flight_%28Bodega_Bay%29.jpg/1280px-Brown_pelican_in_flight_%28Bodega_Bay%29.jpg"
+  },
+  "Blue Whale": {
+    "description": "The blue whale is the largest animal that has ever lived on Earth, reaching lengths of up to 100 feet and weights approaching 200 tons. Industrial whaling in the 20th century reduced global populations by an estimated 97%.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  "Osprey": {
+    "description": "The osprey is a specialized fish eating raptor found on every continent except Antarctica. It is one of the few raptors in the world that dives feet first into water to catch fish plunging up to three feet below the surface.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Osprey_Perched_Snag_Heislerville.jpg/500px-Osprey_Perched_Snag_Heislerville.jpg"
+  },
+  "Pine Marten": {
+    "description": "The American marten often called pine marten is a slender, agile member of the weasel family that inhabits old growth conifer forests across the Sierra Nevada and Rocky Mountains. Skilled tree climbers, they pursue squirrels and birds through the canopy.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Newfoundland_Pine_Marten.jpg/500px-Newfoundland_Pine_Marten.jpg"
+  },
+  "Moose": {
+    "description": "The moose is the largest member of the deer family, with bulls standing over six feet at the shoulder and weighing up to 1,500 pounds. Their iconic palmate antlers can span six feet and are shed and regrown annually."
+  },
+  "Mountain Goat": {
+    "description": "Despite their name, mountain goats are not true goats but North America's only member of the mountain antelope tribe. Their remarkable sure footedness stems from specialized hooves with hard outer edges and soft concave inner pads that grip rock surfaces like climbing shoes."
+  },
+  "Douglas Squirrel": {
+    "description": "Douglas squirrels are energetic conifer forest specialists that harvest seeds from cones and cache them for winter. Their middens of discarded cone scales can be a telltale sign of their presence in western mountain forests.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Douglas_Squirrel_DSC3742vvc.jpg/500px-Douglas_Squirrel_DSC3742vvc.jpg"
+  },
+  "Western Gray Squirrel": {
+    "description": "Western gray squirrels are large, bushy tailed rodents of oak woodlands and mixed conifer forests. They rely heavily on acorns and pine seeds, but also eat fungi, buds, and berries.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/WesternGraySquirrel1.jpg/500px-WesternGraySquirrel1.jpg"
+  },
+  "Clark's Nutcracker": {
+    "description": "Clark's nutcrackers are mountain corvids famous for storing thousands of pine seeds in scattered caches that later help regenerate forests. They have a remarkable memory for cache locations and are especially important in high elevation pine ecosystems.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/ClarksNutcracker.jpg/500px-ClarksNutcracker.jpg"
+  },
+  "California Spotted Owl": {
+    "description": "California spotted owls depend on mature forests with complex canopy structure and downed woody debris. They hunt mostly at night, taking small mammals, birds, and large insects.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/California_spotted_owl%2C_2018_%2852716111935%29.jpg"
+  },
+  "Great Gray Owl": {
+    "description": "Great gray owls are large, silent hunters of northern and montane forests. Despite their size, they feed mostly on voles and other small mammals, locating prey by sound beneath snow.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Great_gray_owl_%2854266764743%29.jpg"
+  },
+  "American Beaver": {
+    "description": "American beavers are ecosystem engineers that shape wetlands by felling trees, building dams, and creating ponds. Their diets are plant based, centered on bark, twigs, leaves, and aquatic vegetation.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/American_Beaver.jpg/500px-American_Beaver.jpg"
+  },
+  "Pronghorn": {
+    "description": "Pronghorn are built for speed, with unmatched endurance across open western plains and sagebrush country. They browse on forbs, shrubs, sage, and grasses and can outrun nearly every land predator in North America.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Antilocapra_americana.jpg"
+  },
+  "Trumpeter Swan": {
+    "description": "Trumpeter swans are the largest native waterfowl in North America and among the heaviest flying birds on the continent. They feed on aquatic vegetation, pondweed, roots, and shoots in shallow lakes and wetlands."
+  },
+  "Canada Lynx": {
+    "description": "Canada lynx are specialized snow country cats with oversized paws that act like snowshoes. Their populations track snowshoe hare abundance, and they depend on deep, persistent snow and dense boreal forest.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Canada_lynx_by_Michael_Zahra.jpg"
+  },
+  "Snowshoe Hare": {
+    "description": "Snowshoe hares are northern rabbits famous for seasonal coat color changes that help them blend into snow. They feed on grasses, twigs, bark, forbs, and shrubs and are a key prey species for lynx, owls, and foxes.",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/m8DKVTUNHjdWqygnbQa2vf.jpg"
+  },
+  "Great Horned Owl": {
+    "description": "Great horned owls are powerful, adaptable nocturnal predators found across North America. They prey on rabbits, rodents, birds, and reptiles, often taking over nests built by other raptors.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bubo_virginianus_06.jpg"
+  },
+  "Desert Cottontail": {
+    "description": "Desert cottontails are common desert and scrubland rabbits that feed on grasses, herbs, cactus, and shrubs. They are an important food source for coyotes, bobcats, owls, and many snakes."
+  },
+  "Bobcat": {
+    "description": "Bobcats are stealthy mid sized cats that adapt to deserts, forests, and even suburban edges. They hunt rabbits, rodents, birds, reptiles, and insects, making them versatile generalist predators.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Bobcat_%2831767259688%29.jpg"
+  },
+  "Gila Monster": {
+    "description": "Gila monsters are venomous desert lizards that spend much of the year hidden underground. They feed on eggs, small mammals, birds, reptiles, and carrion, using a slow but effective ambush strategy."
+  },
+  "Kangaroo Rat": {
+    "description": "Kangaroo rats are desert rodents that survive without drinking water by extracting moisture from seeds and plant matter. Their powerful hind legs let them leap rapidly away from predators.",
+    "imageUrl": "https://naturecanada.ca/wp-content/uploads/2022/07/Ords-Kangaroo-Rat-2-1024x664.png"
+  },
+  "Cactus Wren": {
+    "description": "Cactus wrens are energetic desert songbirds that nest in cactus and thorny shrubs for protection. They eat insects, seeds, fruit, and cactus fruits, and their loud rattling calls carry across desert scrub."
+  },
+  "Burrowing Owl": {
+    "description": "Burrowing owls are small, ground dwelling owls that nest in abandoned burrows and hunt from low perches. Their diet includes insects, small rodents, reptiles, and seeds.",
+    "imageUrl": "https://cdn.britannica.com/29/181429-050-A2AFC966/Burrowing-owl.jpg"
+  },
+  "Desert Iguana": {
+    "description": "Desert iguanas are heat tolerant lizards of the Mojave and Sonoran deserts. They feed mostly on flowers, leaves, buds, fruit, and seeds from desert plants.",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/57c5f6aa579fb31d71581457/f541a5dd-bb20-41b2-b827-153af432d730/Copy+of+DSC_6847-Enhanced-NR.jpg"
+  },
+  "Elephant Seal": {
+    "description": "Northern elephant seals are massive marine mammals that spend most of their lives at sea and haul out only to breed and molt. They dive to great depths in search of fish and squid.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg/1280px-Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg"
+  },
+  "Brandt's Cormorant": {
+    "description": "Brandt's cormorants are coastal seabirds that nest in colonies and dive for fish offshore. Their long necks and powerful feet make them efficient underwater hunters.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Brandt%27s_Cormorant.jpg/1280px-Brandt%27s_Cormorant.jpg"
+  },
+  "Western Gull": {
+    "description": "Western gulls are bold coastal birds that forage along rocky shores, beaches, and harbors. They eat fish, marine invertebrates, eggs, and carrion, and they readily take advantage of human food sources when available.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/1280px-Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg"
+  },
+  "Northern Anchovy": {
+    "description": "A small schooling forage species that feeds on plankton and forms an important part of the coastal marine food web.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Anchovy_closeup.jpg/1280px-Anchovy_closeup.jpg"
+  },
+  "Market Squid": {
+    "description": "A common offshore cephalopod that gathers in schools in California waters and supports many marine predators.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Loligo_opalescens_-_Mimicking_sand.jpg"
+  },
+  "Krill": {
+    "description": "Tiny swarming crustaceans that graze on microscopic plankton and form a crucial base of marine food chains.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/CBNMS_krill_%2849041020337%29.jpg"
+  },
+  "Golden-mantled Ground Squirrel": {
+    "description": "Golden mantled ground squirrels are striped alpine rodents that occupy rocky conifer forests and meadows. They feed on seeds, fungi, grasses, and flowers, and they are a common sight around high elevation trails.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Goldmantelziesel.jpg/500px-Goldmantelziesel.jpg"
+  },
+  "Mountain Chickadee": {
+    "description": "Mountain chickadees are small, highly active songbirds of western conifer forests. They glean insects from bark and foliage but also eat seeds, buds, and spiders.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mountain_Chickadee_Sandia_Mountains.jpg/500px-Mountain_Chickadee_Sandia_Mountains.jpg"
+  },
+  "Rainbow Trout": {
+    "description": "Rainbow trout are adaptable, colorful salmonids found in cold streams and lakes across the West. They feed on aquatic insects, crustaceans, and small fish, and they are a classic indicator species for cool, clean water.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg/500px-Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg"
+  },
+  "Lahontan Cutthroat Trout": {
+    "description": "Lahontan cutthroat trout are the native trout of the Great Basin and Sierra Nevada drainages, including high mountain lakes and streams. They feed on aquatic insects, crustaceans, and smaller fish, and have been heavily affected by habitat loss, dams, and introduced competitors.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Lahontan_cutthroat_trout_image_USFWS.jpg/500px-Lahontan_cutthroat_trout_image_USFWS.jpg"
+  },
+  "Kokanee Salmon": {
+    "description": "Kokanee salmon are landlocked sockeye salmon that spend their lives in lakes and tributaries instead of the ocean. They feed on zooplankton and aquatic insects and are an important seasonal food source for birds and mammals where they spawn.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kokanee_salmon.jpg/500px-Kokanee_salmon.jpg"
+  },
+  "Cooper’s Hawk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Accipiter_cooperii_m_Sam_Smith_Toronto3.jpg/500px-Accipiter_cooperii_m_Sam_Smith_Toronto3.jpg"
+  },
+  "Northern Goshawk": {},
+  "Sharp-shinned Hawk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Accipiter_striatusDO1908P02CA.JPG/500px-Accipiter_striatusDO1908P02CA.JPG"
+  },
+  "Spotted Sandpiper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Actitis-macularia-005.jpg/500px-Actitis-macularia-005.jpg"
+  },
+  "Northern Saw-whet Owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Male_Northern_Saw-whet_Owl_%287364047820%29.jpg/500px-Male_Northern_Saw-whet_Owl_%287364047820%29.jpg"
+  },
+  "White-throated Swift": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/White-throated_Swift_%28Aeronautes_saxatalis%29_in_flight.jpg/500px-White-throated_Swift_%28Aeronautes_saxatalis%29_in_flight.jpg"
+  },
+  "Red-winged Blackbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Red-Winged_Blackbird.png/500px-Red-Winged_Blackbird.png"
+  },
+  "Tricolored Blackbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Blackbird_tricolored_male_summer_california_monte-m-taylor.jpg/500px-Blackbird_tricolored_male_summer_california_monte-m-taylor.jpg"
+  },
+  "Wood Duck": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Wood_Duck_Wissahickon_Creek.png/500px-Wood_Duck_Wissahickon_Creek.png"
+  },
+  "Northern Pintail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Northern_Pintails_%28Male_%26_Female%29_I_IMG_0911.jpg/500px-Northern_Pintails_%28Male_%26_Female%29_I_IMG_0911.jpg"
+  },
+  "American Wigeon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/American_Wigeon_Male.jpg/500px-American_Wigeon_Male.jpg"
+  },
+  "Northern Shoveler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bommer_Weiher_-_Erpel_der_L%C3%B6ffelente.jpg/500px-Bommer_Weiher_-_Erpel_der_L%C3%B6ffelente.jpg"
+  },
+  "Green-winged Teal": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg/500px-Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg"
+  },
+  "Cinnamon Teal": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Sarcelle_cannelle_%28Spatula_cyanoptera%29.jpg/500px-Sarcelle_cannelle_%28Spatula_cyanoptera%29.jpg"
+  },
+  "Mallard": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg/500px-Anas_platyrhynchos_male_female_quadrat.jpg"
+  },
+  "Gadwall": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Gadwall-Anas-strepera.jpg/500px-Gadwall-Anas-strepera.jpg"
+  },
+  "Greater White-fronted Goose": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_white-fronted_goose_in_flight-1045.jpg/500px-Greater_white-fronted_goose_in_flight-1045.jpg"
+  },
+  "American Pipit": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg/500px-Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg"
+  },
+  "Western Scrub Jay": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/California_Scrub_Jay%2C_Richmond%2C_Contra_Costa%2C_California_%2830644196597%29.jpg/500px-California_Scrub_Jay%2C_Richmond%2C_Contra_Costa%2C_California_%2830644196597%29.jpg"
+  },
+  "Black-chinned Hummingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Archilochus-alexandri-003.jpg/500px-Archilochus-alexandri-003.jpg"
+  },
+  "Great Egret": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Great_Egret_%28Ardea_alba%29_in_Breeding_Plumage%2C_Cape_May_County%2C_New_Jersey%2C_USA_%28cropped%29.png/500px-Great_Egret_%28Ardea_alba%29_in_Breeding_Plumage%2C_Cape_May_County%2C_New_Jersey%2C_USA_%28cropped%29.png"
+  },
+  "Great Blue Heron": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/GreatBlueHeronInARiver.jpg/500px-GreatBlueHeronInARiver.jpg"
+  },
+  "Long-eared Owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg/500px-Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg"
+  },
+  "Lesser Scaup": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Drake_Lesser_Scaup_%28Aythya_affinis%29_Barengat_Inlet%2C_New_Jersey%2C_USA.jpg/500px-Drake_Lesser_Scaup_%28Aythya_affinis%29_Barengat_Inlet%2C_New_Jersey%2C_USA.jpg"
+  },
+  "Redhead": {},
+  "Ring-necked Duck": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ring-Necked_Duck.jpg/500px-Ring-Necked_Duck.jpg"
+  },
+  "Greater Scaup": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Drake_Greater_scaup_%28Aythya_marila%29_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg/500px-Drake_Greater_scaup_%28Aythya_marila%29_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg"
+  },
+  "Canvasback": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Aythya_valisineria_at_Las_Gallinas_Wildlife_Ponds.jpg/500px-Aythya_valisineria_at_Las_Gallinas_Wildlife_Ponds.jpg"
+  },
+  "Cedar Waxwing": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Cedar_Waxwing_-_Bombycilla_cedrorum%2C_George_Washington%27s_Birthplace_National_Monument%2C_Colonial_Beach%2C_Virginia_%2839997434862%29.jpg/500px-Cedar_Waxwing_-_Bombycilla_cedrorum%2C_George_Washington%27s_Birthplace_National_Monument%2C_Colonial_Beach%2C_Virginia_%2839997434862%29.jpg"
+  },
+  "American Bittern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Botaurus_lentiginosus_28079.JPG/500px-Botaurus_lentiginosus_28079.JPG"
+  },
+  "Canada Goose": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Canada_goose.jpg/500px-Canada_goose.jpg"
+  },
+  "Bufflehead": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Drake_Bufflehead_LBI_%28cropped%29.png/500px-Drake_Bufflehead_LBI_%28cropped%29.png"
+  },
+  "Common Goldeneye": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Common_Goldeneye_%28Bucephala_clangula%29.jpg/500px-Common_Goldeneye_%28Bucephala_clangula%29.jpg"
+  },
+  "Barrow’s Goldeneye": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Barrows.goldeneye.male.010107.arp.jpg/500px-Barrows.goldeneye.male.010107.arp.jpg"
+  },
+  "Red-tailed Hawk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Red-tailed_Hawk_%2845812546121%29.jpg/500px-Red-tailed_Hawk_%2845812546121%29.jpg"
+  },
+  "Rough-legged Hawk": {},
+  "Green Heron": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Green_heron_%28Butorides_virescens%29%2C_South_Padre_Island%2C_Texas%2C_USA_%28cropped%29.jpg/500px-Green_heron_%28Butorides_virescens%29%2C_South_Padre_Island%2C_Texas%2C_USA_%28cropped%29.jpg"
+  },
+  "Least Sandpiper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Least_Sandpiper_Foraging.png/500px-Least_Sandpiper_Foraging.png"
+  },
+  "California Quail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/California_quail_%28Callipepla_californica%29_male_Tricao.jpg/500px-California_quail_%28Callipepla_californica%29_male_Tricao.jpg"
+  },
+  "Anna’s Hummingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Anna%27s_hummingbird.jpg/500px-Anna%27s_hummingbird.jpg"
+  },
+  "Pine Siskin": {
+    "description": "Pine siskins are irruptive songbirds of conifer forests whose numbers swing widely from year to year. They feed on seeds, buds, and insects, and can appear in large, unpredictable flocks when cone crops fail elsewhere.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Carduelis_pinus_CT7.jpg/500px-Carduelis_pinus_CT7.jpg"
+  },
+  "Lesser Goldfinch": {
+    "description": "Lesser goldfinches are regular residents of dry open scrub and woodland edges. They feed on seeds, buds, and insects and are often seen moving through brushy habitat in small active groups.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg/500px-Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg"
+  },
+  "American Goldfinch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Carduelis_tristis_-Michigan%2C_USA_-male-8.jpg/500px-Carduelis_tristis_-Michigan%2C_USA_-male-8.jpg"
+  },
+  "Cassin’s Finch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Cassin%27s_Finch_%28male%29.jpg/500px-Cassin%27s_Finch_%28male%29.jpg"
+  },
+  "House Finch": {
+    "description": "House finches are the most prominent finch on the Channel Islands, including the endemic southern island subspecies frontalis, which has a heavier bill and some vocal differences. Southern island birds often nest on cactus, while the northern islands retain the mainland subspecies; the San Clemente House Finch was extirpated from Santa Barbara Island during the past century.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/House_finch_%2833688%292.jpg/500px-House_finch_%2833688%292.jpg"
+  },
+  "Purple Finch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Carpodacus_purpureus_CT3.jpg/500px-Carpodacus_purpureus_CT3.jpg"
+  },
+  "Turkey Vulture": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Turkey_vulture_%28Cathartes_aura%29_Orange_Walk.jpg/500px-Turkey_vulture_%28Cathartes_aura%29_Orange_Walk.jpg"
+  },
+  "Hermit Thrush": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Hermit_thrush_%2810787%29.jpg/500px-Hermit_thrush_%2810787%29.jpg"
+  },
+  "Swainson’s Thrush": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Catharus_ustulatus_-North_Dakota-8a.jpg/500px-Catharus_ustulatus_-North_Dakota-8a.jpg"
+  },
+  "Willet": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Catoptrophorus_semipalmatus_edit.jpg/500px-Catoptrophorus_semipalmatus_edit.jpg"
+  },
+  "Brown Creeper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Brown_creeper_%28Certhia_americana%29_in_Center_City%2C_Philadelphia%2C_PA%2C_USA.png/500px-Brown_creeper_%28Certhia_americana%29_in_Center_City%2C_Philadelphia%2C_PA%2C_USA.png"
+  },
+  "Belted Kingfisher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/BeltedKingfisherJG_Male.jpg/500px-BeltedKingfisherJG_Male.jpg"
+  },
+  "Vaux’s Swift": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Vaux%27s_Swift_-_La_Paz_-_Costa_Rica_MG_1768_%2826435571450%29.jpg/500px-Vaux%27s_Swift_-_La_Paz_-_Costa_Rica_MG_1768_%2826435571450%29.jpg"
+  },
+  "Semipalmated Plover": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Semipalmated_Plover_%28Charadrius_semipalmatus%29_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.jpg/500px-Semipalmated_Plover_%28Charadrius_semipalmatus%29_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.jpg"
+  },
+  "Killdeer": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Killdeer_Heislerville.png/500px-Killdeer_Heislerville.png"
+  },
+  "Snow Goose": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Snow_goose_in_Central_Park_%2833138%29.jpg/500px-Snow_goose_in_Central_Park_%2833138%29.jpg"
+  },
+  "Black Tern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/%C4%8Cor%C3%ADk_%C4%8Dierny_%28Chlidonias_niger%29_a_%284644831482%29.jpg/500px-%C4%8Cor%C3%ADk_%C4%8Dierny_%28Chlidonias_niger%29_a_%284644831482%29.jpg"
+  },
+  "Lark Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LarkSparrow.jpg/500px-LarkSparrow.jpg"
+  },
+  "Common Nighthawk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Common_Nighthawk_%2814428313550%29.jpg/500px-Common_Nighthawk_%2814428313550%29.jpg"
+  },
+  "American Dipper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/AmericanDipper.jpg/500px-AmericanDipper.jpg"
+  },
+  "Northern Harrier": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Circus_hudsonius%2C_male_perched%2C_Berkeley%2C_California_%28cropped%29.jpg/500px-Circus_hudsonius%2C_male_perched%2C_Berkeley%2C_California_%28cropped%29.jpg"
+  },
+  "Marsh Wren": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Marshwrenusfws.jpg/500px-Marshwrenusfws.jpg"
+  },
+  "Evening Grosbeak": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Hesperiphona_vespertina_CT3.jpg/500px-Hesperiphona_vespertina_CT3.jpg"
+  },
+  "Northern Flicker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Northern_yellow-shafted_flicker_male_%2833737%29_%28cropped%29.jpg/500px-Northern_yellow-shafted_flicker_male_%2833737%29_%28cropped%29.jpg"
+  },
+  "Band-tailed Pigeon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Patagioenas_fasciata_-San_Luis_Obispo%2C_California%2C_USA-8_%281%29.jpg/500px-Patagioenas_fasciata_-San_Luis_Obispo%2C_California%2C_USA-8_%281%29.jpg"
+  },
+  "Rock Dove": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/500px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg"
+  },
+  "Olive-sided Flycatcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Olive-sided_Flycatcher.jpg"
+  },
+  "Western Wood-pewee": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Western_Wood-Peewee_-_Sisters_-_Oregon_S4E1878_%2819236709745%29.jpg/500px-Western_Wood-Peewee_-_Sisters_-_Oregon_S4E1878_%2819236709745%29.jpg"
+  },
+  "American Crow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Corvus-brachyrhynchos-001.jpg/500px-Corvus-brachyrhynchos-001.jpg"
+  },
+  "Common Raven": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Corvus_corax.jpg/500px-Corvus_corax.jpg"
+  },
+  "Steller’s Jay": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Steller%27s_Jay_flagstaff_arizona.jpg/500px-Steller%27s_Jay_flagstaff_arizona.jpg"
+  },
+  "Tundra Swan": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Cygnus_bewickii_01.jpg/500px-Cygnus_bewickii_01.jpg"
+  },
+  "Black Swift": {},
+  "Blue Grouse": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Dendragapus_fuliginosus_5058.JPG/500px-Dendragapus_fuliginosus_5058.JPG"
+  },
+  "Yellow-rumped Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg/500px-Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg"
+  },
+  "Black-throated Gray Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Black-throated_Gray_Warbler%2C_Anza-Borrego_Desert_State_Park%2C_California.jpg/500px-Black-throated_Gray_Warbler%2C_Anza-Borrego_Desert_State_Park%2C_California.jpg"
+  },
+  "Hermit Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hermit_Warbler_%28Dendroica_occidentalis%29.jpg/500px-Hermit_Warbler_%28Dendroica_occidentalis%29.jpg"
+  },
+  "Yellow Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Yellow_warbler_%2882905%29.jpg/500px-Yellow_warbler_%2882905%29.jpg"
+  },
+  "Townsend’s Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Townsend%27s_warbler_%28Setophaga_townsendi%29_foraging_in_an_American_Tarwort_%28Flourensia_cernua%29_in_Picacho_Hills%2C_Las_Cruces%2C_New_Mexico%2C_USA.jpg/500px-Townsend%27s_warbler_%28Setophaga_townsendi%29_foraging_in_an_American_Tarwort_%28Flourensia_cernua%29_in_Picacho_Hills%2C_Las_Cruces%2C_New_Mexico%2C_USA.jpg"
+  },
+  "Pileated Woodpecker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/PileatedWoodpeckerFeedingonTree%2C_crop.jpg/500px-PileatedWoodpeckerFeedingonTree%2C_crop.jpg"
+  },
+  "Snowy Egret": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Snowy_Egret_%28Egretta_thula%29_Edwin_B_Forsythe_NWR%2C_Galloway%2C_NJ%2C_USA.jpg/500px-Snowy_Egret_%28Egretta_thula%29_Edwin_B_Forsythe_NWR%2C_Galloway%2C_NJ%2C_USA.jpg"
+  },
+  "Pacific-slope Flycatcher": {},
+  "Hammond’s Flycatcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Empidonax_hammondii.jpg/500px-Empidonax_hammondii.jpg"
+  },
+  "Dusky Flycatcher": {},
+  "Willow Flycatcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/20250524_willow_flycatcher_major_donnelly_PD202635.jpg/500px-20250524_willow_flycatcher_major_donnelly_PD202635.jpg"
+  },
+  "Horned Lark": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Horned_lark_%28eremophila_alpestris%29_01.jpg/500px-Horned_lark_%28eremophila_alpestris%29_01.jpg"
+  },
+  "Western Sandpiper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Western_Sandpiper.jpg/500px-Western_Sandpiper.jpg"
+  },
+  "Dunlin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Dunlin_%28Calidris_alpina%29_in_the_Delaware_Bay_at_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/500px-Dunlin_%28Calidris_alpina%29_in_the_Delaware_Bay_at_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png"
+  },
+  "Brewer’s Blackbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Brewers_Blackbird_Esquimalt_Lagoon.jpg/500px-Brewers_Blackbird_Esquimalt_Lagoon.jpg"
+  },
+  "Merlin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Arthur-Pyle_The_Enchanter_Merlin.JPG/500px-Arthur-Pyle_The_Enchanter_Merlin.JPG"
+  },
+  "Prairie Falcon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/USGS_Prairie_Falcon.jpg"
+  },
+  "American Kestrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/American_kestrel_%28Falco_sparverius_cinnamominus%29_male_Leona_Amarga.jpg/500px-American_kestrel_%28Falco_sparverius_cinnamominus%29_male_Leona_Amarga.jpg"
+  },
+  "American Coot": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/American_coot_in_Prospect_Park_%2806152%29.jpg/500px-American_coot_in_Prospect_Park_%2806152%29.jpg"
+  },
+  "Common Snipe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Common_snipe_%28Gallinago_gallinago%29_2022.jpg/500px-Common_snipe_%28Gallinago_gallinago%29_2022.jpg"
+  },
+  "Yellow-billed Loon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg/500px-Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg"
+  },
+  "Arctic Loon": {},
+  "Common Loon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg/500px-Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg"
+  },
+  "Common Yellowthroat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Common_yellowthroat_in_PP_%2814155%29.jpg/500px-Common_yellowthroat_in_PP_%2814155%29.jpg"
+  },
+  "Northern Pygmy-owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/NorthernPygmyOwl.jpg/500px-NorthernPygmyOwl.jpg"
+  },
+  "Sandhill Crane": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Sandhill_Crane_JG.jpg/500px-Sandhill_Crane_JG.jpg"
+  },
+  "Pinyon Jay": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gymnorhinus_cyanocephalus1.jpg/500px-Gymnorhinus_cyanocephalus1.jpg"
+  },
+  "Black-necked Stilt": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Black-necked_Stilt_%28Himantopus_mexicanus%29%2C_Corte_Madera.jpg/500px-Black-necked_Stilt_%28Himantopus_mexicanus%29%2C_Corte_Madera.jpg"
+  },
+  "Barn Swallow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Rauchschwalbe_Hirundo_rustica.jpg/500px-Rauchschwalbe_Hirundo_rustica.jpg"
+  },
+  "Bullock’s Oriole": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bullock%27s_Oriole.jpg/500px-Bullock%27s_Oriole.jpg"
+  },
+  "Least Bittern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Least_Bittern_For_Wiki.png/500px-Least_Bittern_For_Wiki.png"
+  },
+  "Varied Thrush": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Varied_thrush_%2873976%29.jpg/500px-Varied_thrush_%2873976%29.jpg"
+  },
+  "Dark-eyed Junco": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Junco_hyemalis_hyemalis_CT1_%28cropped%29.jpg/500px-Junco_hyemalis_hyemalis_CT1_%28cropped%29.jpg"
+  },
+  "Northern Shrike": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Northern_Shrike%2C_Arvada%2C_Jefferson%2C_Colorado.jpg/500px-Northern_Shrike%2C_Arvada%2C_Jefferson%2C_Colorado.jpg"
+  },
+  "Loggerhead Shrike": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Shrike_Loggerhead_JG.jpg/500px-Shrike_Loggerhead_JG.jpg"
+  },
+  "Herring Gull": {},
+  "California Gull": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/CaliforniaGull.jpg/500px-CaliforniaGull.jpg"
+  },
+  "Ring-billed Gull": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Larus-delawarensis-021.jpg/500px-Larus-delawarensis-021.jpg"
+  },
+  "Bonaparte’s Gull": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Bonaparte%27s_Gull_in_breeding_plumage_-_52016973462.jpg/500px-Bonaparte%27s_Gull_in_breeding_plumage_-_52016973462.jpg"
+  },
+  "Thayer’s Gull": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/THGUc.jpg"
+  },
+  "Gray-crowned Rosy Finch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gray-Crowned_Rosy-Finch.jpg/500px-Gray-Crowned_Rosy-Finch.jpg"
+  },
+  "Long-billed Dowitcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Limnodromus_scolopaceus_Mike_Baird_crop.jpg/500px-Limnodromus_scolopaceus_Mike_Baird_crop.jpg"
+  },
+  "Marbled Godwit": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/MarbledGodwit.jpg/500px-MarbledGodwit.jpg"
+  },
+  "Hooded Merganser": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Hooded_merganser_male_in_Central_Park_%2895790%29.jpg/500px-Hooded_merganser_male_in_Central_Park_%2895790%29.jpg"
+  },
+  "Red Crossbill": {
+    "description": "Red crossbills are specialized conifer-seed eaters that can be common on the Channel Islands checklist despite their unusual cone-feeding diet. Their cross-tipped bills are adapted for extracting seeds from conifer cones.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Red_Crossbills_%28Male%29.jpg/500px-Red_Crossbills_%28Male%29.jpg"
+  },
+  "Wild Turkey": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg/500px-20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg"
+  },
+  "Lincoln’s Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lincoln%27s_sparrow_%2814367%29.jpg/500px-Lincoln%27s_sparrow_%2814367%29.jpg"
+  },
+  "Song Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Song_sparrow_in_Prospect_Park_%2893031%29.jpg/500px-Song_sparrow_in_Prospect_Park_%2893031%29.jpg"
+  },
+  "Common Merganser": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Mergus_merganser_merganser_2078_%285561922560%29.jpg/500px-Mergus_merganser_merganser_2078_%285561922560%29.jpg"
+  },
+  "Red-breasted Merganser": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Red-breasted_Merganser_male_%28Mergus_serrator%29%2C_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg/500px-Red-breasted_Merganser_male_%28Mergus_serrator%29%2C_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg"
+  },
+  "Northern Mockingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mockingbird_in_Bay_Ridge_%2885082%29.jpg/500px-Mockingbird_in_Bay_Ridge_%2885082%29.jpg"
+  },
+  "Brown-headed Cowbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Brown-headed_cowbird_male_%2871126%29.jpg/500px-Brown-headed_cowbird_male_%2871126%29.jpg"
+  },
+  "Townsend’s Solitaire": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TownsendsSolitaire.jpg/500px-TownsendsSolitaire.jpg"
+  },
+  "Ash-throated Flycatcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Myiarchus_cinerascens.jpg/500px-Myiarchus_cinerascens.jpg"
+  },
+  "Clark’s Nutcracker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/ClarksNutcracker.jpg/500px-ClarksNutcracker.jpg"
+  },
+  "Long-billed Curlew": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Long-billed_curlew_at_Drakes_Beach%2C_Point_Reyes.jpg/500px-Long-billed_curlew_at_Drakes_Beach%2C_Point_Reyes.jpg"
+  },
+  "Black-crowned Night Heron": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Nycticorax_nycticorax_457953189.jpg/500px-Nycticorax_nycticorax_457953189.jpg"
+  },
+  "MacGillivray’s Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Geothlypis_tolmiei_Hungry_Horse_MT_1%2C_crop.jpg/500px-Geothlypis_tolmiei_Hungry_Horse_MT_1%2C_crop.jpg"
+  },
+  "Mountain Quail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Oreortyx_pictus.jpg"
+  },
+  "Flammulated Owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Flammulated_owl.jpg"
+  },
+  "Western Screech-owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Western_Screech_Owl.jpg/500px-Western_Screech_Owl.jpg"
+  },
+  "Ruddy Duck": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Ruddy_Duck_%28Oxyura_jamaicensis%29_RWD2.jpg/500px-Ruddy_Duck_%28Oxyura_jamaicensis%29_RWD2.jpg"
+  },
+  "House Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/House_sparrow_male_in_Prospect_Park_%2853532%29.jpg/500px-House_sparrow_male_in_Prospect_Park_%2853532%29.jpg"
+  },
+  "Fox Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Fox_Sparrow_-_27368714849.jpg/500px-Fox_Sparrow_-_27368714849.jpg"
+  },
+  "Lazuli Bunting": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Lazuli_Bunting.jpg/500px-Lazuli_Bunting.jpg"
+  },
+  "American White Pelican": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/American_White_Pelican.jpg/500px-American_White_Pelican.jpg"
+  },
+  "Cliff Swallow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Petrochelidon_pyrrhonota_-flight_-Palo_Alto_Baylands-8.jpg/500px-Petrochelidon_pyrrhonota_-flight_-Palo_Alto_Baylands-8.jpg"
+  },
+  "Double-crested Cormorant": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Phalacrocorax-auritus-007.jpg/500px-Phalacrocorax-auritus-007.jpg"
+  },
+  "Common Poorwill": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Common_Poorwill.jpg/500px-Common_Poorwill.jpg"
+  },
+  "Red-necked Phalarope": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Red-necked_Phalarope.jpg/500px-Red-necked_Phalarope.jpg"
+  },
+  "Wilson’s Phalarope": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Wilson%27s_Phalarope%2C_Oregon_03_%28cropped%29.jpg/500px-Wilson%27s_Phalarope%2C_Oregon_03_%28cropped%29.jpg"
+  },
+  "Black-headed Grosbeak": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Pheucticus_melanocephalus_-California%2C_USA-8.jpg/500px-Pheucticus_melanocephalus_-California%2C_USA-8.jpg"
+  },
+  "Yellow-billed Magpie": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Pica_nuttalli_Lake_San_Antonio.jpg/500px-Pica_nuttalli_Lake_San_Antonio.jpg"
+  },
+  "Black-billed Magpie": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/BlackBilledMagpie.jpg/500px-BlackBilledMagpie.jpg"
+  },
+  "White-headed Woodpecker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Picoides_albolarvatus_FWS.jpg/500px-Picoides_albolarvatus_FWS.jpg"
+  },
+  "Black-backed Woodpecker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Picoides_arcticus_-Brunswick%2C_Vermont%2C_USA_-male-8.jpg/500px-Picoides_arcticus_-Brunswick%2C_Vermont%2C_USA_-male-8.jpg"
+  },
+  "Downy Woodpecker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Dryobates_pubescens_UL_03.jpg/500px-Dryobates_pubescens_UL_03.jpg"
+  },
+  "Hairy Woodpecker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Picoides_villosus_monticola_male1.jpg/500px-Picoides_villosus_monticola_male1.jpg"
+  },
+  "Pine Grosbeak": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Pine_Grosbeak_%28Pinicola_enucleator%29_%2813667564073%29.jpg/500px-Pine_Grosbeak_%28Pinicola_enucleator%29_%2813667564073%29.jpg"
+  },
+  "Green-tailed Towhee": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Green-tailed_Towhee.jpg/500px-Green-tailed_Towhee.jpg"
+  },
+  "California Towhee": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Melozone_crissalis_103257560.jpg/500px-Melozone_crissalis_103257560.jpg"
+  },
+  "Spotted Towhee": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Spotted_Towhee_%2832684403303%29.jpg/500px-Spotted_Towhee_%2832684403303%29.jpg"
+  },
+  "Western Tanager": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Western_Tanager_%28male%29.jpg/500px-Western_Tanager_%28male%29.jpg"
+  },
+  "Horned Grebe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Podiceps_auritus_%2813909539717%29.jpg/500px-Podiceps_auritus_%2813909539717%29.jpg"
+  },
+  "Red-necked Grebe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Red-necked_grebe_%28Podiceps_grisegena_grisegena%29_breeding_adult_Gronjordssoen.jpg/500px-Red-necked_grebe_%28Podiceps_grisegena_grisegena%29_breeding_adult_Gronjordssoen.jpg"
+  },
+  "Eared Grebe": {},
+  "Pied-billed Grebe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pied-billed_Grebe_0561.jpg/500px-Pied-billed_Grebe_0561.jpg"
+  },
+  "Black-capped Chickadee": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Poecile-atricapilla-001.jpg/500px-Poecile-atricapilla-001.jpg"
+  },
+  "Blue-gray Gnatcatcher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Blue-gray_gnatcatcher_in_PP_%2872317%29.jpg/500px-Blue-gray_gnatcatcher_in_PP_%2872317%29.jpg"
+  },
+  "Vesper Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Pooecetes_gramineus_-USA-8_%28cropped%29.jpg/500px-Pooecetes_gramineus_-USA-8_%28cropped%29.jpg"
+  },
+  "Sora": {},
+  "Purple Martin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/PurpleMartin_cajay.jpg/500px-PurpleMartin_cajay.jpg"
+  },
+  "Bushtit": {},
+  "Virginia Rail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Virginia_rail_%2841109%29.jpg/500px-Virginia_rail_%2841109%29.jpg"
+  },
+  "American Avocet": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/American_Avocet1.jpg/500px-American_Avocet1.jpg"
+  },
+  "Ruby-crowned Kinglet": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Regulus_calendula_MP_3.jpg/500px-Regulus_calendula_MP_3.jpg"
+  },
+  "Golden-crowned Kinglet": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Golden-Crowned_Kinglet_EBFNWR.jpg/500px-Golden-Crowned_Kinglet_EBFNWR.jpg"
+  },
+  "Bank Swallow": {},
+  "Rock Wren": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/RockWren.jpg/500px-RockWren.jpg"
+  },
+  "Broad-tailed Hummingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Male_Broad-tailed_Hummingbird_1.jpg/500px-Male_Broad-tailed_Hummingbird_1.jpg"
+  },
+  "Rufous Hummingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Rufous_Hummingbird%2C_male_01.jpg/500px-Rufous_Hummingbird%2C_male_01.jpg"
+  },
+  "Mountain Bluebird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Mountain_Bluebird.jpg/500px-Mountain_Bluebird.jpg"
+  },
+  "Western Bluebird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Western_bluebird_%28male%29.jpg/500px-Western_bluebird_%28male%29.jpg"
+  },
+  "Red-breasted Nuthatch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Red-breasted_Nuthatch_%2848859254972%29.jpg/500px-Red-breasted_Nuthatch_%2848859254972%29.jpg"
+  },
+  "White-breasted Nuthatch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/White-breasted_nuthatch_%2826471%29.jpg/500px-White-breasted_nuthatch_%2826471%29.jpg"
+  },
+  "Pygmy Nuthatch": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/PygmyNuthatch.jpg/500px-PygmyNuthatch.jpg"
+  },
+  "Red-breasted Sapsucker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sphyrapicus_ruber_2.jpg/500px-Sphyrapicus_ruber_2.jpg"
+  },
+  "Williamson’s Sapsucker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Williamson%27s_Sapsucker_-_Sisters_-_Oregon_S4E1518_%2819038668100%29.jpg/500px-Williamson%27s_Sapsucker_-_Sisters_-_Oregon_S4E1518_%2819038668100%29.jpg"
+  },
+  "Brewer’s Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Brewer%27s_sparrow_%28Spizella_breweri%29_foraging_in_front_of_an_American_Tarwort_%28Flourensia_cernua%29_in_Picacho_Hills%2C_Las_Cruces%2C_New_Mexico%2C_USA.jpg/500px-Brewer%27s_sparrow_%28Spizella_breweri%29_foraging_in_front_of_an_American_Tarwort_%28Flourensia_cernua%29_in_Picacho_Hills%2C_Las_Cruces%2C_New_Mexico%2C_USA.jpg"
+  },
+  "Chipping Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Spizella-passerina-015_edit.jpg/500px-Spizella-passerina-015_edit.jpg"
+  },
+  "Northern Rough-winged Swallow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/20250514_northern_rough_winged_swallow_bolton_notch_state_park_PD200438_crop.jpg/500px-20250514_northern_rough_winged_swallow_bolton_notch_state_park_PD200438_crop.jpg"
+  },
+  "Calliope Hummingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Calliope_Hummingbird_by_Dan_Pancamo.jpg/500px-Calliope_Hummingbird_by_Dan_Pancamo.jpg"
+  },
+  "Caspian Tern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Sterna-caspia-010.jpg/500px-Sterna-caspia-010.jpg"
+  },
+  "Forster’s Tern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Forster%27s_Tern%2C_Horicon_NWR%2C_Wisconsin.jpg/500px-Forster%27s_Tern%2C_Horicon_NWR%2C_Wisconsin.jpg"
+  },
+  "Common Tern": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_04.jpg/500px-2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_04.jpg"
+  },
+  "Spotted Owl": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Spotted_Owl_Shasta%E2%80%93Trinity_National_Forest.jpg/500px-Spotted_Owl_Shasta%E2%80%93Trinity_National_Forest.jpg"
+  },
+  "Western Meadowlark": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Sturnella_neglecta_GNP_02.jpg/500px-Sturnella_neglecta_GNP_02.jpg"
+  },
+  "European Starling": {},
+  "Least Grebe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tachybaptus_dominicus_brachyrhynchus_-_Least_grebe%3B_Pantanal_route-park%2C_Corumb%C3%A1%2C_Mato_Grosso_do_Sul%2C_Brazil.jpg/500px-Tachybaptus_dominicus_brachyrhynchus_-_Least_grebe%3B_Pantanal_route-park%2C_Corumb%C3%A1%2C_Mato_Grosso_do_Sul%2C_Brazil.jpg"
+  },
+  "Tree Swallow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tree_swallow_in_JBWR_%2825579%29.jpg/500px-Tree_swallow_in_JBWR_%2825579%29.jpg"
+  },
+  "Violet-green Swallow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Violet-green_Swallow%2C_Mono_Lake%2C_California.jpg/500px-Violet-green_Swallow%2C_Mono_Lake%2C_California.jpg"
+  },
+  "Bewick’s Wren": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bewicks_Wren.jpg/500px-Bewicks_Wren.jpg"
+  },
+  "Greater Yellowlegs": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Greater_yellowlegs_%28Tringa_melanoleuca%29_foraging_at_Huntley_Meadows%2C_Alexandria%2C_Virginia%2C_USA.png/500px-Greater_yellowlegs_%28Tringa_melanoleuca%29_foraging_at_Huntley_Meadows%2C_Alexandria%2C_Virginia%2C_USA.png"
+  },
+  "House Wren": {},
+  "Winter Wren": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Winter_wren_in_Prospect_Park_%2832249%29.jpg/500px-Winter_wren_in_Prospect_Park_%2832249%29.jpg"
+  },
+  "American Robin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/American_robin_%2871307%29.jpg/500px-American_robin_%2871307%29.jpg"
+  },
+  "Western Kingbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Western_kingbird_%2871748%29.jpg/500px-Western_kingbird_%2871748%29.jpg"
+  },
+  "Orange-crowned Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Orange-crowned_warbler1.jpg/500px-Orange-crowned_warbler1.jpg"
+  },
+  "Nashville Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Nashville_Warbler_-_Hunter_Canyon_-_Huachuca_Mtns_-_Sierra_Vista_-_AZ_-_2015-09-03at10-37-163_%2821738186340%29.jpg/500px-Nashville_Warbler_-_Hunter_Canyon_-_Huachuca_Mtns_-_Sierra_Vista_-_AZ_-_2015-09-03at10-37-163_%2821738186340%29.jpg"
+  },
+  "Cassin’s Vireo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Cassin%27s_Vireo_Las_Cruces.jpg/500px-Cassin%27s_Vireo_Las_Cruces.jpg"
+  },
+  "Warbling Vireo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Warbling_vireo_%2882141%29.jpg/500px-Warbling_vireo_%2882141%29.jpg"
+  },
+  "Wilson’s Warbler": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Wilsonia_pusilla.jpg/500px-Wilsonia_pusilla.jpg"
+  },
+  "Yellow-headed Blackbird": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Male_Yellow-headed_Blackbird.jpg/500px-Male_Yellow-headed_Blackbird.jpg"
+  },
+  "Mourning Dove": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Av_Mourning_Dove_JG.jpg/500px-Av_Mourning_Dove_JG.jpg"
+  },
+  "White-throated Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Zonotrichia_albicollis_CT1.jpg/500px-Zonotrichia_albicollis_CT1.jpg"
+  },
+  "Golden-crowned Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Zonotrichia_atricapilla_-British_Columbia%2C_Canada-8.jpg/500px-Zonotrichia_atricapilla_-British_Columbia%2C_Canada-8.jpg"
+  },
+  "White-crowned Sparrow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/White-crowned-Sparrow.jpg/500px-White-crowned-Sparrow.jpg"
+  },
+  "Pallid bat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Pallid_Bat_%28Antrozous_pallidus%29.jpg/500px-Pallid_Bat_%28Antrozous_pallidus%29.jpg"
+  },
+  "Mountain beaver": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Aplodontia.jpg"
+  },
+  "Beaver": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/American_Beaver.jpg/500px-American_Beaver.jpg"
+  },
+  "Big brown bat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Big_brown_bat_crawl.png/500px-Big_brown_bat_crawl.png"
+  },
+  "Porcupine": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Erethizon_dorsatum_-_Prince_Rupert.jpg/500px-Erethizon_dorsatum_-_Prince_Rupert.jpg"
+  },
+  "Mountain lion": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Mountain_Lion_in_Glacier_National_Park.jpg/500px-Mountain_Lion_in_Glacier_National_Park.jpg"
+  },
+  "Northern flying squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Northern_Flying_Squirrel%2C_D%27Alembert%2C_6400_Route_d%27Aiguebelle%2C_Rouyn-Noranda%2C_QC%2C_Canada_imported_from_iNaturalist_photo_41110662.jpg/500px-Northern_Flying_Squirrel%2C_D%27Alembert%2C_6400_Route_d%27Aiguebelle%2C_Rouyn-Noranda%2C_QC%2C_Canada_imported_from_iNaturalist_photo_41110662.jpg"
+  },
+  "Silver-haired bat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Silver-haired_bat.JPG/500px-Silver-haired_bat.JPG"
+  },
+  "Black-tailed hare": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Black-tailed_Jack_Rabbit_%28Lepus_californicus%29.jpg/500px-Black-tailed_Jack_Rabbit_%28Lepus_californicus%29.jpg"
+  },
+  "River otter": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Northern_River_Otter_on_Seedskadee_NWR_%2822802102984%29.jpg/500px-Northern_River_Otter_on_Seedskadee_NWR_%2822802102984%29.jpg"
+  },
+  "Yellow-bellied marmot": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg/500px-Marmota_flaviventris_%28Yellow_Bellied_Marmot%29%2C_Yosemite_NP_-_Diliff.jpg"
+  },
+  "Marten": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Newfoundland_Pine_Marten.jpg/500px-Newfoundland_Pine_Marten.jpg"
+  },
+  "Striped skunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Skunk_about_to_spray.jpg/500px-Skunk_about_to_spray.jpg"
+  },
+  "Long-tailed vole": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Long-tailed_vole.jpg/500px-Long-tailed_vole.jpg"
+  },
+  "Montane vole": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Pahrangat_Valley_montane_vole.jpg/500px-Pahrangat_Valley_montane_vole.jpg"
+  },
+  "Ermine": {},
+  "Long-tailed weasel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Long-tailed_Weasel%2C_Sonoma_County%2C_US-CA%2C_US_imported_from_iNaturalist_photo_108909271.jpg/500px-Long-tailed_Weasel%2C_Sonoma_County%2C_US-CA%2C_US_imported_from_iNaturalist_photo_108909271.jpg"
+  },
+  "Mink": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/MinkforWiki.jpg/500px-MinkforWiki.jpg"
+  },
+  "California myotis": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/California_Myotis_%28Myotis_californicus%29.jpg/500px-California_Myotis_%28Myotis_californicus%29.jpg"
+  },
+  "Long-eared myotis": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Long-eared_myotis.jpg/500px-Long-eared_myotis.jpg"
+  },
+  "Little brown myotis": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Little_Brown_Myotis_%28cropped%29.JPG/500px-Little_Brown_Myotis_%28cropped%29.JPG"
+  },
+  "Fringed myotis": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Fringed_Myotis.jpg"
+  },
+  "Yuma myotis": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Myotis_yumanensis_%28Yuma_myotis%29_%2811362476624%29.jpg/500px-Myotis_yumanensis_%28Yuma_myotis%29_%2811362476624%29.jpg"
+  },
+  "Bushy-tailed woodrat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Neotoma_cinerea.jpg/500px-Neotoma_cinerea.jpg"
+  },
+  "Desert woodrat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Desert_Packrat_%28Neotoma_lepida%29_eating_sunflower_seeds.JPG/500px-Desert_Packrat_%28Neotoma_lepida%29_eating_sunflower_seeds.JPG"
+  },
+  "Pika": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Pika_Feeding_Yellowstone.jpg/500px-Pika_Feeding_Yellowstone.jpg"
+  },
+  "Mule deer": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mule_buck_elk_creek_m_myatt_%285489214303%29.jpg/500px-Mule_buck_elk_creek_m_myatt_%285489214303%29.jpg"
+  },
+  "Muskrat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Muskrat_swimming_Ottawa.jpg/500px-Muskrat_swimming_Ottawa.jpg"
+  },
+  "Brush mouse": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Brush_mouse.jpg/500px-Brush_mouse.jpg"
+  },
+  "Deer mouse": {},
+  "Pinyon mouse": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pinyon_mouse.jpg/500px-Pinyon_mouse.jpg"
+  },
+  "Western pipstrelle": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Western_pipistrelle.jpg"
+  },
+  "Western pipistrelle": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Western_pipistrelle.jpg"
+  },
+  "Raccoon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Raccoon_in_Central_Park_%2835264%29.jpg/500px-Raccoon_in_Central_Park_%2835264%29.jpg"
+  },
+  "Broad-footed mole": {},
+  "Western gray squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/WesternGraySquirrel1.jpg/500px-WesternGraySquirrel1.jpg"
+  },
+  "Dusky shrew": {},
+  "Water shrew": {},
+  "Trowbridge’s shrew": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Trowbridge%27s_Shrew_%28Sorex_trowbridgii%29_observed_by_bob-dodge.JPG/500px-Trowbridge%27s_Shrew_%28Sorex_trowbridgii%29_observed_by_bob-dodge.JPG"
+  },
+  "Vagrant shrew": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Sorex_vagrans.jpg/500px-Sorex_vagrans.jpg"
+  },
+  "California ground squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CA_Ground_Squirrel_on_rock.jpg/500px-CA_Ground_Squirrel_on_rock.jpg"
+  },
+  "Belding’s ground squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/2009-Beldings-Ground-Squirrel.jpg/500px-2009-Beldings-Ground-Squirrel.jpg"
+  },
+  "Golden-mantled ground squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Goldmantelziesel.jpg/500px-Goldmantelziesel.jpg"
+  },
+  "Western spotted skunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Spilogale_gracilis.jpg"
+  },
+  "Nuttall’s cottontail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Nuttall%27s_Cottontail_%28Sylvilagus_nuttallii%29.jpg/500px-Nuttall%27s_Cottontail_%28Sylvilagus_nuttallii%29.jpg"
+  },
+  "Nuttall's cottontail": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Nuttall%27s_Cottontail_%28Sylvilagus_nuttallii%29.jpg/500px-Nuttall%27s_Cottontail_%28Sylvilagus_nuttallii%29.jpg"
+  },
+  "Brazilian free-tailed bat": {},
+  "Yellow-pine chipmunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Yellow_Pine_Chipmunk.jpg/500px-Yellow_Pine_Chipmunk.jpg"
+  },
+  "Least chipmunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Tamias_minimus.jpg/500px-Tamias_minimus.jpg"
+  },
+  "Long-eared chipmunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Long-eared_Chipmunk.jpg/500px-Long-eared_Chipmunk.jpg"
+  },
+  "Allen’s chipmunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Allen%E2%80%99s_chipmunk_near_Lake_Almanor-2326.jpg/500px-Allen%E2%80%99s_chipmunk_near_Lake_Almanor-2326.jpg"
+  },
+  "Lodgepole chipmunk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Lodgepole_Chipmunk_%28Neotamias_speciosus%29.jpg/500px-Lodgepole_Chipmunk_%28Neotamias_speciosus%29.jpg"
+  },
+  "Douglas’ squirrel": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Douglas_Squirrel_DSC3742vvc.jpg/500px-Douglas_Squirrel_DSC3742vvc.jpg"
+  },
+  "Badger": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Badger_laying_on_ground._-_DPLA_-_0335977b4d1504edc799834081ca4fd5.jpg/500px-Badger_laying_on_ground._-_DPLA_-_0335977b4d1504edc799834081ca4fd5.jpg"
+  },
+  "Mountain pocket gopher": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pocket-mountain-gopher.jpg/500px-Pocket-mountain-gopher.jpg"
+  },
+  "Western jumping mouse": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zapus_princeps.jpg/500px-Zapus_princeps.jpg"
+  },
+  "Long-toed salamander": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Ambystoma_macrodactylum_sigillatum%2C_Plumas_County%2C_CA.jpg/500px-Ambystoma_macrodactylum_sigillatum%2C_Plumas_County%2C_CA.jpg"
+  },
+  "Western toad": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bufo_boreas_5629.JPG/500px-Bufo_boreas_5629.JPG"
+  },
+  "Pacific treefrog": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pacific_Tree_Frog_%28Pseudacris_regilla%29_3.JPG/500px-Pacific_Tree_Frog_%28Pseudacris_regilla%29_3.JPG"
+  },
+  "Bullfrog": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/North-American-bullfrog1.jpg/500px-North-American-bullfrog1.jpg"
+  },
+  "Mountain yellow-legged frog": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rana_muscosa.jpg"
+  },
+  "Rubber boa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Charina_bottae_190641848.jpg/500px-Charina_bottae_190641848.jpg"
+  },
+  "Northern alligator lizard": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Northern_alligator_lizard.jpg/500px-Northern_alligator_lizard.jpg"
+  },
+  "Southern alligator lizard": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Elgaria_multicarinata.jpg/500px-Elgaria_multicarinata.jpg"
+  },
+  "Sagebrush lizard": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Sceloporus_graciosus_az.jpg/500px-Sceloporus_graciosus_az.jpg"
+  },
+  "Western fence lizard": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Sceloporus_occidentalis%2C_Sacramento_County%2C_California.jpg/500px-Sceloporus_occidentalis%2C_Sacramento_County%2C_California.jpg"
+  },
+  "Western aquatic garter snake": {},
+  "Western terrestrial garter snake": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Coast_Garter_Snake.jpg/500px-Coast_Garter_Snake.jpg"
+  },
+  "Common garter snake": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Thamnophis_sirtalis_sirtalis_Wooster.jpg/500px-Thamnophis_sirtalis_sirtalis_Wooster.jpg"
+  },
+  "Goldfish": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Gold_fish1.jpg/500px-Gold_fish1.jpg"
+  },
+  "Tahoe sucker": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Catostomus_tahoensis.jpg/500px-Catostomus_tahoensis.jpg"
+  },
+  "Piute sculpin": {},
+  "Carp": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Unsere_S%C3%BC%C3%9Fwasserfische_%28Tafel_33%29_%286102602781%29.jpg/500px-Unsere_S%C3%BC%C3%9Fwasserfische_%28Tafel_33%29_%286102602781%29.jpg"
+  },
+  "Mosquito fish": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Gambusia_affinis_male.jpg/500px-Gambusia_affinis_male.jpg"
+  },
+  "Tui chub": {},
+  "Brown bullhead": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ameiurus_nebulosus.jpg/500px-Ameiurus_nebulosus.jpg"
+  },
+  "Bluegill": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bluegill_%28cropped%29.jpg/500px-Bluegill_%28cropped%29.jpg"
+  },
+  "Largemouth bass": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Largemouth_Bass_%28Micropterus_salmoides%29_June_2023_%28cropped%29.jpg/500px-Largemouth_Bass_%28Micropterus_salmoides%29_June_2023_%28cropped%29.jpg"
+  },
+  "Smallmouth bass": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Smallmouth_Bass_%2849561724026%29.jpg/500px-Smallmouth_Bass_%2849561724026%29.jpg"
+  },
+  "Golden shiner": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Notemigonus_crysoleucas-1.jpg/500px-Notemigonus_crysoleucas-1.jpg"
+  },
+  "Golden trout": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/California_Golden_Trout.jpg/500px-California_Golden_Trout.jpg"
+  },
+  "Lahontan cutthroat trout": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Lahontan_cutthroat_trout_image_USFWS.jpg/500px-Lahontan_cutthroat_trout_image_USFWS.jpg"
+  },
+  "Rainbow trout": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg/500px-Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg"
+  },
+  "Kokanee salmon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kokanee_salmon.jpg/500px-Kokanee_salmon.jpg"
+  },
+  "White crappie": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/White_Crappie.jpg/500px-White_Crappie.jpg"
+  },
+  "Black crappie": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Black_crappie.jpg/500px-Black_crappie.jpg"
+  },
+  "Mountain whitefish": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Prosopium_williamsoni.jpg/500px-Prosopium_williamsoni.jpg"
+  },
+  "Speckled dace": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Speckled_Dace.jpg/500px-Speckled_Dace.jpg"
+  },
+  "Lahontan redside shiner": {},
+  "German brown trout": {},
+  "Brook trout": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Brook_trout_in_water.jpg/500px-Brook_trout_in_water.jpg"
+  },
+  "Mackinaw (lake) trout": {},
+  "Sugar Pine": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sugar_Pine.jpg"
+  },
+  "Ponderosa Pine": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Pinus_ponderosa_15932.JPG/500px-Pinus_ponderosa_15932.JPG"
+  },
+  "Jeffrey Pine": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Mature_Jeffrey_Pine.JPG/500px-Mature_Jeffrey_Pine.JPG"
+  },
+  "Incense Cedar": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Calocedrus_decurrens_Yosemite_NP.jpg/500px-Calocedrus_decurrens_Yosemite_NP.jpg"
+  },
+  "Douglas-fir": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Pseudotsuga_menziesii_4584.JPG/500px-Pseudotsuga_menziesii_4584.JPG"
+  },
+  "White Fir": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Abies_concolor_Yosemite_NP.jpg/500px-Abies_concolor_Yosemite_NP.jpg"
+  },
+  "Red Fir": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Red_fir_forest_Giant_Sequoia_National_Monument.jpg/500px-Red_fir_forest_Giant_Sequoia_National_Monument.jpg"
+  },
+  "Quaking Aspen": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/2013-10-06_15_04_21_Aspens_during_autumn_along_the_Changing_Canyon_Nature_Trail_in_Lamoille_Canyon%2C_Nevada.jpg/500px-2013-10-06_15_04_21_Aspens_during_autumn_along_the_Changing_Canyon_Nature_Trail_in_Lamoille_Canyon%2C_Nevada.jpg"
+  },
+  "Pacific Dogwood": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/2338_PacificDogwood.jpg/500px-2338_PacificDogwood.jpg"
+  },
+  "Bigleaf Maple": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Acer_macrophyllum_1199.jpg/500px-Acer_macrophyllum_1199.jpg"
+  },
+  "California Black Oak": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Quercus_kelloggii_Las_Trampas.jpg/500px-Quercus_kelloggii_Las_Trampas.jpg"
+  },
+  "Pacific Madrone": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Arbutus_menziesii_5822.JPG/500px-Arbutus_menziesii_5822.JPG"
+  }
+}

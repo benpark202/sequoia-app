@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'eco-app' in project 'eco-app' (no dependencies)
